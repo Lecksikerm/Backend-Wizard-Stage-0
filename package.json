@@ -1,0 +1,17 @@
+{
+  "name": "backend-wizards-stage0",
+  "version": "1.0.0",
+  "description": "Stage 0 API Integration & Data Processing Assessment",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
